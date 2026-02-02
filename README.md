@@ -4,9 +4,9 @@
 
 ### The Most Advanced Polymarket Copy Trading Bot for Automated Prediction Market Success
 
-[![Launch App](https://img.shields.io/badge/🚀_Launch_App-polycopytrade.com-10b981?style=for-the-badge&logoColor=white)](https://www.polycopytrade.com/)
-[![Documentation](https://img.shields.io/badge/📖_Documentation-Read_Docs-3b82f6?style=for-the-badge)](https://www.polycopytrade.com/documentation.php)
-[![Get Started](https://img.shields.io/badge/⚡_Get_Started-Sign_Up_Free-f59e0b?style=for-the-badge)](https://www.polycopytrade.com/login.php)
+[![Launch App](https://img.shields.io/badge/🚀_Launch_App-polycopytrade.com-10b981?style=for-the-badge&logoColor=white)](https://www.polycopytrade.net/)
+[![Documentation](https://img.shields.io/badge/📖_Documentation-Read_Docs-3b82f6?style=for-the-badge)](https://www.polycopytrade.net/documentation.php)
+[![Get Started](https://img.shields.io/badge/⚡_Get_Started-Sign_Up_Free-f59e0b?style=for-the-badge)](https://www.polycopytrade.net/login.php)
 
 ---
 </div>
@@ -14,7 +14,7 @@
 
 ## 🎯 What is Polymarket Copy Trade?
 
-[**Polymarket Copy Trade**](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot - Automated Prediction Market Trading") is the industry-leading automated copy trading platform designed specifically for Polymarket prediction markets. Our sophisticated **Polymarket copy trading bot** enables both novice and experienced traders to automatically mirror the trades of top-performing prediction market traders in real-time.
+[**Polymarket Copy Trade**](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot - Automated Prediction Market Trading") is the industry-leading automated copy trading platform designed specifically for Polymarket prediction markets. Our sophisticated **Polymarket copy trading bot** enables both novice and experienced traders to automatically mirror the trades of top-performing prediction market traders in real-time.
 
 The platform eliminates the need for constant market monitoring, complex analysis, and manual trade execution. Simply select which successful traders you want to follow, configure your risk parameters, and let the **Polymarket Copy Trading Bot** handle everything else.
 
@@ -32,7 +32,7 @@ The platform eliminates the need for constant market monitoring, complex analysi
 
 ## 🏆 Why Choose Our Polymarket Copy Trading Bot?
 
-The [Polymarket Copy Trade](https://www.polycopytrade.com/ "Best Polymarket Copy Trading Bot") platform stands apart from alternatives through our commitment to performance, security, and user experience.
+The [Polymarket Copy Trade](https://www.polycopytrade.net/ "Best Polymarket Copy Trading Bot") platform stands apart from alternatives through our commitment to performance, security, and user experience.
 
 ### Competitive Advantages
 
@@ -63,7 +63,7 @@ The [Polymarket Copy Trade](https://www.polycopytrade.com/ "Best Polymarket Copy
 
 ## ✨ Key Features
 
-The [**Polymarket Copy Trading Bot**](https://www.polycopytrade.com/ "Polymarket Copy Trade - Automated Trading Platform") includes a comprehensive suite of features designed for maximum profitability and ease of use.
+The [**Polymarket Copy Trading Bot**](https://www.polycopytrade.net/ "Polymarket Copy Trade - Automated Trading Platform") includes a comprehensive suite of features designed for maximum profitability and ease of use.
 
 ### Core Trading Features
 
@@ -91,7 +91,7 @@ The [**Polymarket Copy Trading Bot**](https://www.polycopytrade.com/ "Polymarket
 
 ## 🔄 How Polymarket Copy Trading Works
 
-Understanding how the [Polymarket Copy Trade](https://www.polycopytrade.com/ "How Polymarket Copy Trading Bot Works") system operates helps you maximize your results.
+Understanding how the [Polymarket Copy Trade](https://www.polycopytrade.net/ "How Polymarket Copy Trading Bot Works") system operates helps you maximize your results.
 
 ### Trade Flow Diagram
 
@@ -136,7 +136,7 @@ Understanding how the [Polymarket Copy Trade](https://www.polycopytrade.com/ "Ho
 
 ## 🚀 Getting Started Guide
 
-Start copy trading on [Polymarket Copy Trade](https://www.polycopytrade.com/login.php "Sign Up for Polymarket Copy Trading Bot") in just a few minutes.
+Start copy trading on [Polymarket Copy Trade](https://www.polycopytrade.net/login.php "Sign Up for Polymarket Copy Trading Bot") in just a few minutes.
 
 ### Prerequisites
 
@@ -151,7 +151,7 @@ Before you begin with the **Polymarket Copy Trading Bot**, ensure you have:
 
 #### Step 1: Connect Your Wallet
 
-Visit [polycopytrade.com](https://www.polycopytrade.com/ "Polymarket Copy Trade Platform") and click "Connect Wallet"
+Visit [polycopytrade.com](https://www.polycopytrade.net/ "Polymarket Copy Trade Platform") and click "Connect Wallet"
 
 ```
 1. Click "Connect with MetaMask"
@@ -162,11 +162,11 @@ Visit [polycopytrade.com](https://www.polycopytrade.com/ "Polymarket Copy Trade 
 
 #### Step 2: Choose Your Plan
 
-Navigate to [Subscription](https://www.polycopytrade.com/subscription.php "Polymarket Copy Trade Pricing") and select a plan
+Navigate to [Subscription](https://www.polycopytrade.net/subscription.php "Polymarket Copy Trade Pricing") and select a plan
 
 #### Step 3: Configure the Bot
 
-Access [Copy Bot Settings](https://www.polycopytrade.com/copy-bot.php "Configure Polymarket Copy Trading Bot")
+Access [Copy Bot Settings](https://www.polycopytrade.net/copy-bot.php "Configure Polymarket Copy Trading Bot")
 
 ```yaml
 Configuration Options:
@@ -182,13 +182,13 @@ Choose from our curated trader lists or add custom wallet addresses
 
 #### Step 5: Activate & Monitor
 
-Start the bot and track performance on your [Dashboard](https://www.polycopytrade.com/dashboard.php "Polymarket Copy Trade Dashboard")
+Start the bot and track performance on your [Dashboard](https://www.polycopytrade.net/dashboard.php "Polymarket Copy Trade Dashboard")
 
 ---
 
 ## 👥 Trader Selection System
 
-The [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Copy Trade Trader Selection") uses a sophisticated ranking algorithm to identify top performers.
+The [Polymarket Copy Trading Bot](https://www.polycopytrade.net/ "Polymarket Copy Trade Trader Selection") uses a sophisticated ranking algorithm to identify top performers.
 
 ### Ranking Criteria
 
@@ -224,7 +224,7 @@ Supported Formats:
 
 ## 💎 Subscription Plans
 
-Choose the perfect [Polymarket Copy Trade](https://www.polycopytrade.com/subscription.php "Polymarket Copy Trading Bot Pricing Plans") plan for your trading needs.
+Choose the perfect [Polymarket Copy Trade](https://www.polycopytrade.net/subscription.php "Polymarket Copy Trading Bot Pricing Plans") plan for your trading needs.
 
 ### Plan Comparison
 
@@ -250,13 +250,13 @@ Choose the perfect [Polymarket Copy Trade](https://www.polycopytrade.com/subscri
 
 > 💡 **Tip**: BNB Chain recommended for lowest fees
 
-[**View Pricing →**](https://www.polycopytrade.com/subscription.php "Polymarket Copy Trade Subscription Plans")
+[**View Pricing →**](https://www.polycopytrade.net/subscription.php "Polymarket Copy Trade Subscription Plans")
 
 ---
 
 ## 🌐 Supported Networks
 
-The [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Copy Trade Supported Networks") supports multiple blockchain networks for payment flexibility.
+The [Polymarket Copy Trading Bot](https://www.polycopytrade.net/ "Polymarket Copy Trade Supported Networks") supports multiple blockchain networks for payment flexibility.
 
 | Network | Chain ID | Status | USDC Contract |
 |---------|----------|--------|---------------|
@@ -268,7 +268,7 @@ The [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Cop
 
 ## ⚙️ Bot Configuration
 
-Customize your [Polymarket Copy Trade](https://www.polycopytrade.com/copy-bot.php "Configure Polymarket Copy Trading Bot") experience with comprehensive settings.
+Customize your [Polymarket Copy Trade](https://www.polycopytrade.net/copy-bot.php "Configure Polymarket Copy Trading Bot") experience with comprehensive settings.
 
 ### Configuration Schema
 
@@ -306,7 +306,7 @@ Customize your [Polymarket Copy Trade](https://www.polycopytrade.com/copy-bot.ph
 
 ### Settings Location
 
-Configure your bot at [Settings](https://www.polycopytrade.com/settings.php "Polymarket Copy Trade Settings"):
+Configure your bot at [Settings](https://www.polycopytrade.net/settings.php "Polymarket Copy Trade Settings"):
 - Notification preferences
 - Account management
 
@@ -314,7 +314,7 @@ Configure your bot at [Settings](https://www.polycopytrade.com/settings.php "Pol
 
 ## 📊 Market Categories
 
-The [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Copy Trade Market Categories") supports all major prediction market categories.
+The [Polymarket Copy Trading Bot](https://www.polycopytrade.net/ "Polymarket Copy Trade Market Categories") supports all major prediction market categories.
 
 | Category | Examples | Volatility | Volume |
 |----------|----------|------------|--------|
@@ -331,7 +331,7 @@ The [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Cop
 
 ## 🛡️ Risk Management
 
-Protect your capital with the [Polymarket Copy Trade](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot Risk Management") advanced risk controls.
+Protect your capital with the [Polymarket Copy Trade](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot Risk Management") advanced risk controls.
 
 ### Risk Parameters
 
@@ -355,7 +355,7 @@ Aggressive:    Position 50% | Concurrent 20 | Stop Loss 30%
 
 ## 🔐 Security & Trust
 
-[Polymarket Copy Trade](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot Security") prioritizes the security of your assets and data.
+[Polymarket Copy Trade](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot Security") prioritizes the security of your assets and data.
 
 ### Security Features
 
@@ -379,7 +379,7 @@ Aggressive:    Position 50% | Concurrent 20 | Stop Loss 30%
 
 ## 📈 Performance Metrics
 
-Track your [Polymarket Copy Trade](https://www.polycopytrade.com/dashboard.php "Polymarket Copy Trading Bot Performance") results with detailed analytics.
+Track your [Polymarket Copy Trade](https://www.polycopytrade.net/dashboard.php "Polymarket Copy Trading Bot Performance") results with detailed analytics.
 
 ### Dashboard Metrics
 
@@ -395,7 +395,7 @@ Track your [Polymarket Copy Trade](https://www.polycopytrade.com/dashboard.php "
 
 ## 📚 API Documentation
 
-For advanced users, the [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Copy Trade API") provides programmatic access.
+For advanced users, the [Polymarket Copy Trading Bot](https://www.polycopytrade.net/ "Polymarket Copy Trade API") provides programmatic access.
 
 ### Endpoints
 
@@ -438,7 +438,7 @@ Endpoints:
 <details>
 <summary><strong>What is Polymarket Copy Trade and how does it work?</strong></summary>
 
-[Polymarket Copy Trade](https://www.polycopytrade.com/ "What is Polymarket Copy Trading Bot") is an automated platform that monitors successful Polymarket traders and automatically replicates their trades in your account. When a trader you follow makes a trade, our bot detects it within milliseconds and executes the same trade proportionally in your wallet.
+[Polymarket Copy Trade](https://www.polycopytrade.net/ "What is Polymarket Copy Trading Bot") is an automated platform that monitors successful Polymarket traders and automatically replicates their trades in your account. When a trader you follow makes a trade, our bot detects it within milliseconds and executes the same trade proportionally in your wallet.
 
 </details>
 
@@ -478,14 +478,14 @@ Absolutely. You can:
 <details>
 <summary><strong>How fast are trades executed?</strong></summary>
 
-Our [Polymarket Copy Trading Bot](https://www.polycopytrade.com/ "Polymarket Copy Trade Speed") achieves sub-100ms execution from detection to order placement. This ensures you get entry prices as close as possible to the original trader.
+Our [Polymarket Copy Trading Bot](https://www.polycopytrade.net/ "Polymarket Copy Trade Speed") achieves sub-100ms execution from detection to order placement. This ensures you get entry prices as close as possible to the original trader.
 
 </details>
 
 <details>
 <summary><strong>Can I pause or stop the bot anytime?</strong></summary>
 
-Yes, you have complete control. You can pause, stop, or modify the bot settings at any time from your [Dashboard](https://www.polycopytrade.com/dashboard.php "Polymarket Copy Trade Dashboard"). No penalties or lock-in periods.
+Yes, you have complete control. You can pause, stop, or modify the bot settings at any time from your [Dashboard](https://www.polycopytrade.net/dashboard.php "Polymarket Copy Trade Dashboard"). No penalties or lock-in periods.
 
 </details>
 
@@ -504,7 +504,7 @@ Pay directly from your MetaMask or compatible Web3 wallet.
 <details>
 <summary><strong>Do you offer refunds?</strong></summary>
 
-We offer a satisfaction guarantee. If you're not satisfied within the first 7 days, contact our support team to discuss your situation. See our [Terms of Service](https://www.polycopytrade.com/terms-of-service.php "Polymarket Copy Trade Terms") for full details.
+We offer a satisfaction guarantee. If you're not satisfied within the first 7 days, contact our support team to discuss your situation. See our [Terms of Service](https://www.polycopytrade.net/terms-of-service.php "Polymarket Copy Trade Terms") for full details.
 
 </details>
 
@@ -512,7 +512,7 @@ We offer a satisfaction guarantee. If you're not satisfied within the first 7 da
 <summary><strong>How do I contact support?</strong></summary>
 
 - **Live Chat**: Available on all pages
-- **Email**: Through our [Contact Page](https://www.polycopytrade.com/contact.php "Contact Polymarket Copy Trade")
+- **Email**: Through our [Contact Page](https://www.polycopytrade.net/contact.php "Contact Polymarket Copy Trade")
 - **Response Time**: Priority support for Professional and Enterprise plans
 
 </details>
@@ -521,20 +521,20 @@ We offer a satisfaction guarantee. If you're not satisfied within the first 7 da
 
 ## 💬 Support & Community
 
-Get help and connect with other [Polymarket Copy Trade](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot Community") users.
+Get help and connect with other [Polymarket Copy Trade](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot Community") users.
 
 ### Support Channels
 
 | Channel | Link | Response Time |
 |---------|------|---------------|
-| **📧 Contact Form** | [Contact Us](https://www.polycopytrade.com/contact.php "Contact Polymarket Copy Trade Support") | < 24 hours |
+| **📧 Contact Form** | [Contact Us](https://www.polycopytrade.net/contact.php "Contact Polymarket Copy Trade Support") | < 24 hours |
 | **💬 Live Chat** | Available on site | Real-time |
-| **📖 Documentation** | [Read Docs](https://www.polycopytrade.com/documentation.php "Polymarket Copy Trade Documentation") | Self-service |
+| **📖 Documentation** | [Read Docs](https://www.polycopytrade.net/documentation.php "Polymarket Copy Trade Documentation") | Self-service |
 | **🐦 Twitter** | @polycopytrade | Updates |
 
 ### Resources
 
-- [Full Documentation](https://www.polycopytrade.com/documentation.php "Polymarket Copy Trading Bot Documentation")
+- [Full Documentation](https://www.polycopytrade.net/documentation.php "Polymarket Copy Trading Bot Documentation")
 - [Video Tutorials](#) (Coming Soon)
 - [Blog & Updates](#) (Coming Soon)
 
@@ -542,14 +542,14 @@ Get help and connect with other [Polymarket Copy Trade](https://www.polycopytrad
 
 ## ⚖️ Legal Information
 
-Important legal documents for [Polymarket Copy Trade](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot Legal"):
+Important legal documents for [Polymarket Copy Trade](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot Legal"):
 
 | Document | Description |
 |----------|-------------|
-| [**Terms of Service**](https://www.polycopytrade.com/terms-of-service.php "Polymarket Copy Trade Terms of Service") | Platform usage terms and conditions |
-| [**Privacy Policy**](https://www.polycopytrade.com/privacy-policy.php "Polymarket Copy Trade Privacy Policy") | How we handle your data |
-| [**Cookie Policy**](https://www.polycopytrade.com/cookie-policy.php "Polymarket Copy Trade Cookie Policy") | Cookie usage information |
-| [**Risk Disclosure**](https://www.polycopytrade.com/risk-disclosure.php "Polymarket Copy Trade Risk Disclosure") | Trading risk information |
+| [**Terms of Service**](https://www.polycopytrade.net/terms-of-service.php "Polymarket Copy Trade Terms of Service") | Platform usage terms and conditions |
+| [**Privacy Policy**](https://www.polycopytrade.net/privacy-policy.php "Polymarket Copy Trade Privacy Policy") | How we handle your data |
+| [**Cookie Policy**](https://www.polycopytrade.net/cookie-policy.php "Polymarket Copy Trade Cookie Policy") | Cookie usage information |
+| [**Risk Disclosure**](https://www.polycopytrade.net/risk-disclosure.php "Polymarket Copy Trade Risk Disclosure") | Trading risk information |
 
 ### Disclaimer
 
@@ -563,19 +563,19 @@ Trading prediction markets involves substantial risk. Past performance of trader
 
 Join 2,400+ traders already using the most advanced **Polymarket Copy Trading Bot**
 
-[![Start Trading Now](https://img.shields.io/badge/🚀_Start_Trading_Now-Get_Started-10b981?style=for-the-badge)](https://www.polycopytrade.com/login.php)
-[![View Pricing](https://img.shields.io/badge/💎_View_Pricing-See_Plans-6366f1?style=for-the-badge)](https://www.polycopytrade.com/subscription.php)
-[![Learn More](https://img.shields.io/badge/📖_Learn_More-Documentation-3b82f6?style=for-the-badge)](https://www.polycopytrade.com/documentation.php)
+[![Start Trading Now](https://img.shields.io/badge/🚀_Start_Trading_Now-Get_Started-10b981?style=for-the-badge)](https://www.polycopytrade.net/login.php)
+[![View Pricing](https://img.shields.io/badge/💎_View_Pricing-See_Plans-6366f1?style=for-the-badge)](https://www.polycopytrade.net/subscription.php)
+[![Learn More](https://img.shields.io/badge/📖_Learn_More-Documentation-3b82f6?style=for-the-badge)](https://www.polycopytrade.net/documentation.php)
 
 ---
 
 <sub>
 
-**[Polymarket Copy Trade](https://www.polycopytrade.com/ "Polymarket Copy Trading Bot")** - The Ultimate Polymarket Copy Trading Bot
+**[Polymarket Copy Trade](https://www.polycopytrade.net/ "Polymarket Copy Trading Bot")** - The Ultimate Polymarket Copy Trading Bot
 
 © 2025 Polymarket Copy Trade. All rights reserved.
 
-[Home](https://www.polycopytrade.com/ "Polymarket Copy Trade Home") · [Dashboard](https://www.polycopytrade.com/dashboard.php "Dashboard") · [Copy Bot](https://www.polycopytrade.com/copy-bot.php "Copy Bot") · [Pricing](https://www.polycopytrade.com/subscription.php "Pricing") · [Contact](https://www.polycopytrade.com/contact.php "Contact")
+[Home](https://www.polycopytrade.net/ "Polymarket Copy Trade Home") · [Dashboard](https://www.polycopytrade.net/dashboard.php "Dashboard") · [Copy Bot](https://www.polycopytrade.net/copy-bot.php "Copy Bot") · [Pricing](https://www.polycopytrade.net/subscription.php "Pricing") · [Contact](https://www.polycopytrade.net/contact.php "Contact")
 
 </sub>
 
